@@ -117,8 +117,9 @@ arma::vec matchcov(arma::mat& ref , arma::mat& obj, arma::rowvec& thres, arma::r
       id_min = id_index(min_id(0));
 
       // Storing the index of matched observation in obj
-      match(i) = index(arma::conv_to<int>::from(id_min));
-
+      //match(i) = index(arma::conv_to<int>::from(id_min));
+      match(i) = index(static_cast<int>(arma::as_scalar(id_min)));
+      
       // Index of unmatched observation in obj
       unmatched_id = find(index != match(i));
 

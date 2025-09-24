@@ -1,4 +1,4 @@
-cbb2a2b9dfd7f8d4186904b274835c44 *DESCRIPTION
+d5e04778804aef354f5537cf83d70481 *DESCRIPTION
 11d7c4278597dd8cd9218fc22219928f *LICENSE
 e2102b4a08b9a889a53ebf7ec099fe8b *NAMESPACE
 ceecb11a488e375cf05087a0e436bf7c *R/AMK.R
@@ -28,7 +28,7 @@ c0f47bcfa60f1952f5f39dc6e4ccfa00 *R/deltaEnergy.R
 72d5bdf7e0f751e9cdbd947f71392190 *R/syncSize.R
 ff69b171ab9fcefd8cf5bef63184f404 *R/tempGP.R
 a51c0ebb0bb92baad5fbe9dfb0d28c1e *R/tempGPSubroutines.R
-2836b2c5db38c9819380bd093383d89d *build/partial.rdb
+24bc7c3f5a645905c53152bd3d0b8f61 *build/partial.rdb
 293fcf5c2299e63b105cd06d13deaaa5 *data/data1.rda
 61e28230852ab07042ddc00f1729c8e3 *data/data2.rda
 c78c22a61aee40bd958a60b87b5fd627 *man/AMK.Rd
@@ -54,6 +54,6 @@ cf422d596254963bd0684841e7f87192 *man/updateData.tempGP.Rd
 0d6a3958eb1eb86dc0be3e6f759c5ba2 *src/GPMethods.cpp
 2c365a66d66d5a0c38c83f26be540a21 *src/Makevars
 fa7bb641a05fb0203b1a1c736b8ca141 *src/Makevars.win
-d80272e5fdd4084a737caffe90d48b2a *src/MatchInternal2.cpp
+cec87c1e0c8ae65322319ca0bae97bfd *src/MatchInternal2.cpp
 c6ec2f4fb70d33840624e93f46995c16 *src/RcppExports.cpp
 c2ba954dfed0cb812ee18e46aede2a14 *src/Vecchia_attachments.cpp
