@@ -91,9 +91,21 @@ XgbPCFit = function(trainX, trainY, testX, max.depth = 8, eta = 0.25, nthread = 
     stop("nrounds must be a positive integer.")
   }
 
-  modelFit = xgboost::xgboost(data = trainX, label = trainY, max.depth = max.depth, eta = eta, nthread = nthread, nrounds = nrounds, verbose=FALSE)
-
-  testPred = predict(modelFit, testX)
+  use_new_api <- "x" %in% names(formals(xgboost::xgboost))
+  
+  if (use_new_api) {
+    modelFit <- xgboost::xgboost(x = as.matrix(trainX), y = trainY,
+                                 learning_rate = eta, max_depth = max.depth,
+                                 nthread = nthread, nrounds = nrounds,
+                                 objective = "reg:squarederror", verbose = 0)
+  } else {
+    modelFit <- xgboost::xgboost(data = as.matrix(trainX), label = trainY,
+                                 eta = eta, max.depth = max.depth,
+                                 nthread = nthread, nrounds = nrounds,
+                                 objective = "reg:squarederror", verbose = 0)
+  }
+  
+  testPred <- predict(modelFit, as.matrix(testX))
   
   return(testPred)
 }
